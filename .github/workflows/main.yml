@@ -20,7 +20,19 @@ jobs:
       - name: Extract project
         run: |
           mkdir -p salon
-          unzip -q salon.zip -d salon
+          unzip -q salon-duzeltilmis.zip -d salon
+
+          SETTINGS=$(find salon -type f \( -name settings.gradle -o -name settings.gradle.kts \) -print -quit)
+
+          if [ -z "$SETTINGS" ]; then
+            echo "Gradle settings dosyası bulunamadı!"
+            find salon -maxdepth 4 -type f
+            exit 1
+          fi
+
+          PROJECT_DIR=$(dirname "$SETTINGS")
+          echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
+          echo "Proje klasörü: $PROJECT_DIR"
 
       - name: Setup Java
         uses: actions/setup-java@v4
@@ -43,11 +55,11 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build APK
-        run: gradle -p salon assembleDebug --stacktrace
+        run: gradle -p "$PROJECT_DIR" assembleDebug --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Seyit-Alkan-Salon-APK
-          path: salon/app/build/outputs/apk/debug/app-debug.apk
+          path: ${{ env.PROJECT_DIR }}/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
