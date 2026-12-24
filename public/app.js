@@ -4,7 +4,7 @@ import { getFirestore, collection, doc, getDoc, onSnapshot, runTransaction, dele
 
 // Firebase yapılandırması
 const firebaseConfig = {
-  apiKey: "AIzaSyDDJHqWdjpcp4jcCD53H0leNAIjr-f1dD8",
+  apiKey: "AIzaSyAR5rC9makx_dMdMzwpZZ2kfoxeRuIJWv4",
   authDomain: "seyit-alkan-salon.firebaseapp.com",
   projectId: "seyit-alkan-salon",
   storageBucket: "seyit-alkan-salon.firebasestorage.app",
