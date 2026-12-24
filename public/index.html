@@ -1,1 +1,60 @@
-
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="SEYİT ALKAN HAIR SALON — premium online randevu.">
+  <title>SEYİT ALKAN HAIR SALON</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#"><span class="brand-mark">SA</span><span><b>SEYİT ALKAN</b><small>HAIR SALON</small></span></a>
+    <nav><a href="#booking">Randevu</a><a href="#about">Salon</a><a href="#contact">İletişim</a></nav>
+    <button class="admin-link" id="adminOpen">PERSONEL GİRİŞİ</button>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><i></i> PREMIUM GROOMING EXPERIENCE</p>
+        <h1>Tarzınız,<br><em>imzanızdır.</em></h1>
+        <p class="hero-text">Detaylara verilen önem, kusursuz bir deneyime dönüşür. Size en uygun zamanı seçin; gerisini bize bırakın.</p>
+        <div class="hero-actions"><a class="gold-button" href="#booking">RANDEVU OLUŞTUR <span>↗</span></a><a class="text-link" href="#about">SALONU KEŞFET</a></div>
+        <div class="hero-meta"><span>01 — KİŞİYE ÖZEL HİZMET</span><span>02 — KOLAY ONLINE RANDEVU</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-panel"><span class="panel-kicker">THE ART OF GROOMING</span><div class="monogram">SA</div><div class="panel-rule"></div><span class="panel-bottom">SEYİT ALKAN · HAIR SALON</span></div>
+        <div class="floating-tag">EST. <b>EXCELLENCE</b></div>
+      </div>
+    </section>
+    <section class="ticker"><div>PRECISION <b>✦</b> STYLE <b>✦</b> EXPERIENCE <b>✦</b> PRECISION <b>✦</b> STYLE <b>✦</b> EXPERIENCE <b>✦</b></div></section>
+    <section class="booking-section wrap" id="booking">
+      <div class="section-heading reveal"><p class="eyebrow">YOUR TIME, YOUR STYLE</p><h2>Randevunuzu <em>ayırın.</em></h2><p>Size uygun gün, berber ve saati seçerek randevunuzu kolayca oluşturun.</p></div>
+      <div class="booking-shell reveal">
+        <div class="booking-top"><span><b>ONLINE RANDEVU</b><small>Şifresiz müşteri işlemi</small></span><span class="live"><i></i> CANLI MÜSAİTLİK</span></div>
+        <div class="step"><span>01</span><div><b>TARİH SEÇİN</b><small>Önümüzdeki 7 gün</small></div></div>
+        <div class="date-list" id="dates"></div>
+        <div class="step"><span>02</span><div><b>BERBERİNİZİ SEÇİN</b><small>Size hizmet verecek uzman</small></div></div>
+        <div class="barber-list" id="barbers">
+          <button class="barber active" data-barber="Serkan"><span class="avatar">S</span><span><b>Serkan</b><small>Profesyonel berber</small></span><i>✓</i></button>
+          <button class="barber" data-barber="Serhad"><span class="avatar">S</span><span><b>Serhad</b><small>Profesyonel berber</small></span><i>✓</i></button>
+        </div>
+        <div class="step"><span>03</span><div><b>MÜSAİT SAATLER</b><small>Son randevu başlangıcı 22:00 · Kapanış 23:00</small></div><span class="live" id="slotStatus">YÜKLENİYOR</span></div>
+        <div class="slot-grid" id="slots"><p class="muted">Saatler yükleniyor…</p></div>
+        <p class="booking-note">Randevu onayınız Firestore üzerinden anında kaydedilir. Aynı saat başka biri tarafından alınırsa sistem otomatik olarak engeller.</p>
+      </div>
+    </section>
+    <section class="about wrap" id="about"><div class="about-art"><div class="about-frame"><span>SA</span><small>CRAFT · CARE · CONFIDENCE</small></div></div><div class="about-copy"><p class="eyebrow">THE SALON</p><h2>Her detayda<br><em>ustalık.</em></h2><p>Modern stil anlayışını, özenli hizmet ve kişisel dokunuşla buluşturuyoruz. Kendinize ayırdığınız zamanın değerini biliyoruz.</p><a class="text-link" href="#booking">RANDEVUNUZU PLANLAYIN ↗</a></div></section>
+    <section class="contact wrap" id="contact"><div><p class="eyebrow">VISIT US</p><h2>Salonumuza <em>bekleriz.</em></h2><p class="muted">Konum ve iletişim bilgilerimiz</p></div><div class="contact-card"><span class="contact-label">TELEFON</span><a href="tel:+905012016304">+90 501 201 63 04</a><span class="contact-label">KONUM</span><a href="https://maps.app.goo.gl/24hURWUDpVT8g4G96?g_st=ac" target="_blank" rel="noopener">Google Maps'te yol tarifi al ↗</a></div></section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#"><span class="brand-mark">SA</span><span><b>SEYİT ALKAN</b><small>HAIR SALON</small></span></a><span>© <span id="year"></span> SEYİT ALKAN HAIR SALON</span><span>CRAFTED WITH PRECISION.</span></footer>
+  <dialog id="bookingDialog"><form method="dialog" id="bookingForm"><button class="close" value="cancel" aria-label="Kapat">×</button><p class="eyebrow">COMPLETE YOUR BOOKING</p><h3>Randevunuzu <em>tamamlayın.</em></h3><p id="chosenSlot" class="chosen"></p><label>Ad soyad<input id="customerName" required maxlength="80" placeholder="Adınız ve soyadınız"></label><label>Telefon numarası<input id="customerPhone" required type="tel" maxlength="20" placeholder="05xx xxx xx xx"></label><button class="gold-button full" id="confirmBooking" value="default">RANDEVUYU ONAYLA ↗</button><p class="form-message" id="bookingMessage"></p></form></dialog>
+  <dialog id="adminDialog"><form method="dialog" id="adminForm"><button class="close" value="cancel">×</button><p class="eyebrow">STAFF ACCESS</p><h3>Personel <em>girişi.</em></h3><label>E-posta<input id="adminEmail" type="email" value="tekinapo787@gmail.com" required></label><label>Şifre<input id="adminPassword" type="password" required placeholder="Yönetici şifresi"></label><button class="gold-button full" id="adminLogin" value="default">GİRİŞ YAP ↗</button><button class="text-button" id="adminLogout" type="button" hidden>OTURUMU KAPAT</button><p class="form-message" id="adminMessage"></p><div id="adminAppointments"></div></form></dialog>
+  <div class="toast" id="toast"></div>
+  <script type="module" src="app.js"></script>
+</body></html>
